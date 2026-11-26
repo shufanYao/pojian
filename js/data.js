@@ -2368,4 +2368,68 @@ I know that already for your forwardness you have deserved rewards and crowns an
 我丈夫在东方做官，随从的人马一千多，他走在最前头。凭什么认出我丈夫？骑白马、后面跟着黑马驹的那位就是；青丝系着马尾，黄金络着马头；腰间佩着鹿卢剑，价值上千万。十五岁做太守府的小吏，二十岁做朝廷的大夫，三十岁做侍中郎，四十岁做一城的长官。他人生得白净，胡须疏疏地长着。在公府里踱着方步，在府中从容地小步快走。在座的有几千人，都说我丈夫出众。」`,
     publishAt: "2026-12-02T20:00:00+08:00",
   },
+
+  {
+    id: "conciliation-with-america",
+    cat: "speeches",
+    title: "论与美洲和解（节选）",
+    subtitle: "On Moving His Resolutions for Conciliation with the Colonies",
+    author: "埃德蒙·伯克",
+    authorShort: "伯克",
+    authorInitial: "B",
+    authorRole: "英国政治家 · 辉格党下院议员 · 1729 — 1797",
+    era: "1775年3月22日 · 英国·伦敦·威斯敏斯特宫下院",
+    excerpt: "伟大的帝国与狭小的心胸，配不到一处。",
+    authorIntro: [
+      "爱尔兰都柏林人，父亲是律师。1750 年赴伦敦中殿律师学院习法，未久弃法从文，1757 年以《论崇高与美》在文坛立名，1758 年起主持《年鉴》多年。",
+      "1765 年任罗金厄姆侯爵的秘书，同年进入下院，此后三十年以辉格党议员身份活跃于议会，1774 至 1780 年代表布里斯托尔。他反对对北美殖民地动武，也反对法国大革命，被后世视为保守主义的开山者；本篇是他 1775 年 3 月 22 日提出和解决议时的演说。",
+    ],
+    facts: [
+      ["生于", "1729年1月12日 · 爱尔兰都柏林"],
+      ["议席", "1765年入下院 · 1774—1780年任布里斯托尔议员"],
+      ["辞世", "1797年7月9日 · 白金汉郡比肯斯菲尔德"],
+    ],
+    background: [
+      { h: "倾茶之后的一年", p: "1773 年 12 月波士顿倾茶，英国议会次年接连立法封锁波士顿港、改组马萨诸塞政体，殖民地称之为「强制法案」。北美各地以抵制英货、自组议会相抗，伦敦收到的报告一年比一年坏。" },
+      { h: "九项决议，78 对 270", p: "1775 年 3 月 22 日，伯克在下院提出九项和解决议，主张以殖民地议会自愿输将取代议会直接课税。九项全部被否决，其中第一项记票 78 对 270。" },
+      { h: "三周之后的枪声", p: "1775 年 4 月 19 日，列克星顿与康科德开火。同年 8 月英王宣布殖民地处于叛乱状态，伯克所指的那条路就此断绝。" },
+    ],
+    caveat: [
+      "本篇所据为 1775 年伦敦 J. Dodsley 刊行的单行本（美国国会图书馆藏，LCCN 17024799），不是现场速记稿。18 世纪的下院没有官方逐字记录，记者靠记忆复述，记录笔记还属违规，下院直到 1783 年才解禁；今日通行的伯克演说文字，源头都是 1775 年付印的本子。",
+      "前两段与第三段从 1775 年印本，十八世纪的拼写与标点一仍其旧（如 favourite、justice, tells me）；1918 年 Macmillan 校本改作 favorite，删去这两处逗号，又将「I am not ripe」写作「I hope I am not ripe」、「Rawleigh」写作「Raleigh」。",
+      "末段依 1918 年 Macmillan 校本——1775 年印本的网络转录止于该段之前——与 1906 年《世界名演说》本相比，仅逗号与两处语序小异。",
+      "通说「动议以 78 票对 270 票被否决」；1775 年印本卷首的决议表只在第一项下记 ayes 78、noes 270，其余八项均记 passed in the negative 而未记票数。",
+    ],
+    lang: "en",
+    type: "prose",
+    originalLabel: "英文原文",
+    translationLabel: "中文译文",
+    original: `First, the people of the colonies are descendants of Englishmen. England, Sir, is a nation which still I hope respects, and formerly adored her freedom. The colonists emigrated from you, when this part of your character was most predominant; and they took this bias and direction the moment they parted from your hands. They are therefore not only devoted to liberty, but to liberty according to English ideas, and on English principles. Abstract liberty, like other mere abstractions, is not to be found.—Liberty inheres in some sensible object; and every nation has formed to itself some favourite point which by way of eminence becomes the criterion of their happiness. It happened, you know, Sir, that the great contests for freedom in this country were from the earliest times chiefly upon the question of taxing. Most of the contests in the ancient commonwealths turned primarily on the right of election of Magistrates; or on the balance among the several orders of the state. The question of money was not with them so immediate. But in England it was otherwise.
+
+……
+
+It looks to me to be narrow and pedantic, to apply the ordinary ideas of criminal justice to this great public contest. I do not know the method of drawing up an indictment against a whole people. I cannot insult and ridicule the feelings of millions of my fellow-creatures, as Sir Edward Coke insulted one excellent individual (Sir Walter Rawleigh) at the bar. I am not ripe to pass sentence on the gravest public bodies entrusted with magistracies of great authority and dignity, and charged with the safety of their fellow-citizens, upon the very same title that I am. I really think, that for wise men this is not judicious, for sober men, not decent; for minds tinctured with humanity, not mild and merciful.
+
+……
+
+The question with me is, not whether you have a right to render your people miserable; but whether it is not your interest to make them happy? It is not, what a lawyer tells me I may do, but what humanity, reason, and justice, tells me I ought to do. Is a politic act the worse for being a generous one? Is no concession proper, but that which is made from your want of right to keep what you grant?
+
+……
+
+All this, I know well enough, will sound wild and chimerical to the profane herd of those vulgar and mechanical politicians who have no place among us; a sort of people who think that nothing exists but what is gross and material, and who, therefore, far from being qualified to be directors of the great movement of empire, are not fit to turn a wheel in the machine. But to men truly initiated and rightly taught, these ruling and master principles which, in the opinion of such men as I have mentioned, have no substantial existence, are in truth everything, and all in all. Magnanimity in politics is not seldom the truest wisdom; and a great empire and little minds go ill together.`,
+    translation: `首先，殖民地的人民是英国人的后裔。先生，英国至今仍是一个——我希望如此——尊重自由、并且曾经崇敬自由的国家。殖民者是在你们这一品性最为彰显的时节迁出去的；他们离开你们之手的那一刻，就带走了这一倾向与路向。因此他们不但热爱自由，而且是按英国人的观念、依英国人的原则去热爱自由。抽象的自由，如同别的纯粹抽象之物一样，是找不到的。自由总要寄寓在某种可感之物上；每个民族都为自己选定了某个钟爱的着落点，这个点便以其卓异而成了他们衡量幸福的标准。先生，您知道，我国自古以来为自由而作的大争，主要都落在课税一事上。古代各共和国的争斗，首先围绕执政官的选举权，或围绕国内各等级之间的平衡；钱财问题对它们并不那样切近。而在英国，情形就不同了。
+
+……
+
+在我看来，把寻常的刑法观念套到这场重大的公共争执上，是狭窄而迂阔的。我不知道该怎样去对一整个民族提起公诉。我不能像爱德华·柯克爵士在法庭上羞辱那位卓越的人物（沃尔特·雷利爵士）一样，去羞辱、嘲弄千百万同胞的感情。我还没有成熟到可以对那些最庄重的公共团体下判决的地步——它们受托执掌极有权威与尊严的职位，肩负着同胞的安全，其名分与我本人全然相同。我真以为，对明智的人，这不算明智；对清醒的人，这不算体面；对存有仁厚之心的人，这不算温和与慈悲。
+
+……
+
+在我看来，问题不在于你有没有权利把治下之民弄得痛苦不堪，而在于使治下之民幸福，是否并不合乎你的利益？告诉我该做什么的，不是律师所说的「我可以做」，而是人道、理性与正义所说的「我应当做」。一项政治举措，会因为它是宽厚的而变得更坏吗？难道只有在本无权利保留你所让与之物的时候，让步才算得当？
+
+……
+
+这一切，我深知，在那些在我们中间本无位置的、粗鄙而机械的政客听来，会显得狂放虚妄——就是那类人，他们认为除了粗重有形之物便无物存在，因而远不配做帝国这场大运动的引领者，连在这架机器上转一个轮子也不配。但对真正入门、受过正当教诲的人说来，这些统摄性的、主导性的原则，被上述诸公看成并无实体存在，实则就是一切，是万有中的万有。政治上的宽宏大量，往往正是最真实的智慧；而一个伟大的帝国与狭小的心胸，是配不到一处的。`,
+    publishAt: "2026-12-04T20:00:00+08:00",
+  },
 ];
