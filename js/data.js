@@ -2552,4 +2552,74 @@ All this, I know well enough, will sound wild and chimerical to the profane herd
 身子不能列在男儿的行列里，心却比男儿还要刚烈。算来我这一生的肝胆，总因他人而热。俗人的胸襟，谁能识得我呢？英雄走到末路，本就该受这样的磨折。茫茫人世，到哪里去寻一个知音？泪水打湿了青衫。`,
     publishAt: "2026-12-09T20:00:00+08:00",
   },
+
+  {
+    id: "camus-nobel-speech",
+    cat: "speeches",
+    title: "诺贝尔文学奖受奖演说（节选）",
+    subtitle: "Discours de Suède",
+    author: "阿尔贝·加缪",
+    authorShort: "加缪",
+    authorInitial: "C",
+    authorRole: "法国小说家、剧作家 · 1957年诺贝尔文学奖 · 1913 — 1960",
+    era: "1957年12月10日 · 斯德哥尔摩市政厅",
+    excerpt: "作家不为制造历史的人服务，而为承受历史的人服务。",
+    authorIntro: [
+      "1913 年生于法属阿尔及利亚蒙多维，父亲在他出生次年阵亡于第一次世界大战，母亲替人帮佣。他靠助学金读完中学，进入阿尔及尔大学攻读哲学。1942 年以《局外人》成名，同年出版《西西弗神话》，1947 年《鼠疫》，1956 年《堕落》。",
+      "第二次世界大战期间参加抵抗运动，巴黎解放后为《战斗报》撰写专栏；1947 年退出政治新闻，此后主要写小说、随笔与剧本，并在剧场做导演和改编。1957 年获诺贝尔文学奖，1960 年 1 月 4 日死于车祸，年仅 46 岁，未完成的自传体小说《第一人》在他身后出版。他不愿被归入任何意识形态，生前一直拒绝「存在主义者」这顶帽子。",
+    ],
+    facts: [
+      ["出生", "1913年11月7日 · 法属阿尔及利亚蒙多维"],
+      ["获奖", "1957年诺贝尔文学奖 · 时年44岁"],
+      ["辞世", "1960年1月4日 · 车祸"],
+    ],
+    background: [
+      { h: "宴会上的答辞", p: "诺贝尔奖于每年 12 月 10 日颁授，当天晚上在斯德哥尔摩市政厅设宴，获奖者按例致答辞。加缪这篇答辞约一千六百词，只讲一件事：他心目中的艺术，以及作家该站的位置。" },
+      { h: "沉默的作家，远方的囚徒", p: "开场便指向两处：欧洲「最伟大的几位」作家被迫沉默，他的故土阿尔及利亚正陷于「无休无止的不幸」。1954 年 11 月阿尔及利亚起事，到这时战争已打了三年。" },
+      { h: "四年之后的车祸", p: "1960 年 1 月 4 日，加缪在法国约讷省死于车祸，年仅 46 岁；同车的伽利玛出版社负责人米歇尔·伽利玛身受重伤，数日后不治。他随身的皮包里，装着长篇小说《第一人》未完成的手稿。" },
+    ],
+    caveat: [
+      "本篇是 1957 年 12 月 10 日斯德哥尔摩市政厅诺贝尔奖宴会上的答辞。法文原文据诺贝尔基金会官网所刊文本，中文为本站自译。",
+      "《Discours de Suède》（瑞典演说）是 1958 年巴黎伽利玛出版社为加缪两篇受奖演说所出的单行本书名：除本篇宴会答辞外，还收有同年 12 月 14 日在乌普萨拉大学所讲的《艺术家及其时代》。中译与转述常把两篇混称，本站副题沿用书名，正文只取宴会答辞。",
+      "本篇为节选：自「我们当中没有谁大到足以承担这样的使命」一节之后，略去三节（论「我这一代」的处境、论「阻止世界散架」、以及重述作家真实位置的一节），以「……」标示，径接末段结语。删节只为篇幅，保留部分未改字句。",
+      "卒地两说：诺贝尔基金会记作「桑斯」，另有大量文献记车祸发生在约讷省维尔布勒万附近。两地同属约讷省，本站只记到省，不坐实市镇。",
+    ],
+    lang: "fr",
+    type: "prose",
+    originalLabel: "法文原文（节选）",
+    translationLabel: "中文译文",
+    original: `Sire, Madame, Altesses Royales, Mesdames, Messieurs,
+
+En recevant la distinction dont votre libre Académie a bien voulu m’honorer, ma gratitude était d’autant plus profonde que je mesurais à quel point cette récompense dépassait mes mérites personnels. Tout homme et, à plus forte raison, tout artiste, désire être reconnu. Je le désire aussi. Mais il ne m’a pas été possible d’apprendre votre décision sans comparer son retentissement à ce que je suis réellement. Comment un homme presque jeune, riche de ses seuls doutes et d’une œuvre encore en chantier, habitué à vivre dans la solitude du travail ou dans les retraites de l’amitié, n’aurait-il pas appris avec une sorte de panique un arrêt qui le portait d’un coup, seul et réduit à lui-même, au centre d’une lumière crue ? De quel cœur aussi pouvait-il recevoir cet honneur à l’heure où, en Europe, d’autres écrivains, parmi les plus grands, sont réduits au silence, et dans le temps même où sa terre natale connaît un malheur incessant ?
+
+J’ai connu ce désarroi et ce trouble intérieur. Pour retrouver la paix, il m’a fallu, en somme, me mettre en règle avec un sort trop généreux. Et, puisque je ne pouvais m’égaler à lui en m’appuyant sur mes seuls mérites, je n’ai rien trouvé d’autre pour m’aider que ce qui m’a soutenu tout au long de ma vie, et dans les circonstances les plus contraires : l’idée que je me fais de mon art et du rôle de l’écrivain. Permettez seulement que, dans un sentiment de reconnaissance et d’amitié, je vous dise, aussi simplement que je le pourrai, quelle est cette idée.
+
+Je ne puis vivre personnellement sans mon art. Mais je n’ai jamais placé cet art au-dessus de tout. S’il m’est nécessaire au contraire, c’est qu’il ne se sépare de personne et me permet de vivre, tel que je suis, au niveau de tous. L’art n’est pas à mes yeux une réjouissance solitaire. Il est un moyen d’émouvoir le plus grand nombre d’hommes en leur offrant une image privilégiée des souffrances et des joies communes. Il oblige donc l’artiste à ne pas se séparer ; il le soumet à la vérité la plus humble et la plus universelle. Et celui qui, souvent, a choisi son destin d’artiste parce qu’il se sentait différent apprend bien vite qu’il ne nourrira son art, et sa différence, qu’en avouant sa ressemblance avec tous. L’artiste se forge dans cet aller retour perpétuel de lui aux autres, à mi-chemin de la beauté dont il ne peut se passer et de la communauté à laquelle il ne peut s’arracher. C’est pourquoi les vrais artistes ne méprisent rien ; ils s’obligent à comprendre au lieu de juger. Et s’ils ont un parti à prendre en ce monde ce ne peut être que celui d’une société où, selon le grand mot de Nietzsche, ne règnera plus le juge, mais le créateur, qu’il soit travailleur ou intellectuel.
+
+Le rôle de l’écrivain, du même coup, ne se sépare pas de devoirs difficiles. Par définition, il ne peut se mettre aujourd’hui au service de ceux qui font l’histoire : il est au service de ceux qui la subissent. Ou sinon, le voici seul et privé de son art. Toutes les armées de la tyrannie avec leurs millions d’hommes ne l’enlèveront pas à la solitude, même et surtout s’il consent à prendre leur pas. Mais le silence d’un prisonnier inconnu, abandonné aux humiliations à l’autre bout du monde, suffit à retirer l’écrivain de l’exil chaque fois, du moins, qu’il parvient, au milieu des privilèges de la liberté, à ne pas oublier ce silence, et à le relayer pour le faire retentir par les moyens de l’art.
+
+Aucun de nous n’est assez grand pour une pareille vocation. Mais dans toutes les circonstances de sa vie, obscur ou provisoirement célèbre, jeté dans les fers de la tyrannie ou libre pour un temps de s’exprimer, l’écrivain peut retrouver le sentiment d’une communauté vivante qui le justifiera, à la seule condition qu’il accepte, autant qu’il peut, les deux charges qui font la grandeur de son métier : le service de la vérité et celui de la liberté. Puisque sa vocation est de réunir le plus grand nombre d’hommes possible, elle ne peut s’accommoder du mensonge et de la servitude qui, là où ils règnent, font proliférer les solitudes. Quelles que soient nos infirmités personnelles, la noblesse de notre métier s’enracinera toujours dans deux engagements difficiles à maintenir : le refus de mentir sur ce que l’on sait et la résistance à l’oppression.
+
+……
+
+Ramené ainsi à ce que je suis réellement, à mes limites, à mes dettes, comme à ma foi difficile, je me sens plus libre de vous montrer pour finir, l’étendue et la générosité de la distinction que vous venez de m’accorder, plus libre de vous dire aussi que je voudrais la recevoir comme un hommage rendu à tous ceux qui, partageant le même combat, n’en ont reçu aucun privilège, mais ont connu au contraire malheur et persécution. Il me restera alors à vous en remercier, du fond du cœur, et à vous faire publiquement, en témoignage personnel de gratitude, la même et ancienne promesse de fidélité que chaque artiste vrai, chaque jour, se fait à lui-même, dans le silence.`,
+    signoff: ["Prononcé au banquet des prix Nobel,", "Albert Camus", "Hôtel de ville de Stockholm · 10 décembre 1957"],
+    translation: `陛下，夫人，各位殿下，女士们，先生们：
+
+承蒙你们这秉持自由的学院愿意把这份荣誉授予我；我越衡量这奖赏与我个人功绩之间的距离，感激便越深。人人都渴望被承认，艺术家更是如此，我也一样。可是听到你们的决定，我无法不把它的震动与真实的自己相比。一个还算年轻、全部财富只是自己的疑惑、作品仍在施工中的人，习惯了在劳作的孤独或友情的退避里过活，忽然被一纸决定独自拎出来、剥到只剩自己，搁在刺眼的光中央，他怎么会不生出几分惊慌？他又能以怎样的心情接受这份荣誉——此刻在欧洲，别的作家，甚至最伟大的几位，正被压得不能出声；而他的故土，正经历着无休无止的不幸？
+
+这种失措与内里的翻腾，我经历过。要重得安宁，我总得与这份过于慷慨的命运讲和。既然单凭自身功绩无法与之相称，我能求助的便只有支撑了我一生、在最相反的境遇里也不曾松手的那样东西：我对艺术、对作家角色的看法。请允许我怀着感激与友善，尽我所能简单地把它说给你们听。
+
+就我个人而言，没有艺术便活不下去。但我从未把艺术置于一切之上。它之所以对我不可或缺，恰恰因为它不把人分开，让我能以本来的样子，与所有人处在同一高度上生活。在我眼里，艺术不是一个人的自娱。它是一种手段：向他们捧出一幅被格外照亮的图景——共同的苦难与共同的欢乐，从而打动尽可能多的人。于是它要求艺术家不得自我隔绝，把他交付给最卑微也最普遍的真实。而那个常常因为觉得自己与众不同才择定艺术家命运的人，很快便会明白：他若不承认自己与众人相似，便既养不活自己的艺术，也保不住那点与众不同。艺术家是在自身与他人之间永不停歇的往返里锻造成形的，位置正在他离不开的美与挣不脱的人群之间。所以真正的艺术家不轻蔑任何东西；他们逼自己去理解，而不是去评判。倘若他们在这世上必须站到某一边，那只能是尼采那句名言所说的社会：在那里统治的不再是审判者，而是创造者，无论他是劳动者还是知识分子。
+
+作家的角色，也就同样离不开艰难的义务。按定义，他今天不能去为那些制造历史的人服务：他为承受历史的人服务。否则，他便孤立无援，并被剥夺自己的艺术。暴政的万千军队也不能把他从孤独里拉走，尤其当他愿意跟上它们的步子时更是如此。可是，世界另一端一个无名囚徒被弃于屈辱之中的沉默，就足以把作家从他的流放里唤回——只要他在自由的种种特权之中，还能不忘记那沉默，还能替它转达，用艺术的手段让它响起来。
+
+我们当中没有谁大到足以承担这样的使命。但在生活的任何境遇里——无名也好，暂时有名也好，被投入暴政的镣铐也好，暂时还能自由言说也好——作家都可以重新找到一种活着的共同体的感觉，而那个共同体将为他作证；唯一的条件是他尽力承担起那两副担子，那正是他这行当的伟大所在：为真理服务，为自由服务。既然他的使命是把尽可能多的人聚在一起，它便不能与谎言和奴役相容——这两样东西所到之处，孤独便疯长。无论我们个人有什么残缺，我们这行当的高贵，永远扎根于两项难以守住的承诺：对自己所知之事不肯说谎，对压迫不肯屈服。
+
+……
+
+这样被还原为真实的我——连同我的限度、我的欠债，以及我那艰难的信条——我在收尾时反而更自由：可以坦然让你们看到你们刚授予我的这份荣誉有多大、多慷慨；也更自由地告诉你们，我愿意把它当作献给所有那些人的敬意——他们分担着同一场战斗，却未因此得到任何优待，反而历尽不幸与迫害。那么剩下来，我便只有衷心向你们道谢，并当着你们的面，以我个人的感激为证，重许那个古老而同样的忠贞之诺：每一个真正的艺术家，每天都在沉默中对自己许下它。`,
+    signoffT: ["在诺贝尔奖宴会上的答辞，", "阿尔贝·加缪", "斯德哥尔摩市政厅 · 1957年12月10日"],
+    publishAt: "2026-12-11T20:00:00+08:00",
+  },
 ];
