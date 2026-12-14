@@ -2719,4 +2719,96 @@ Ramené ainsi à ce que je suis réellement, à mes limites, à mes dettes, comm
 江边沙洲上那白发的渔夫与樵夫，看惯了秋月春风。一壶浊酒，相逢便足欢喜。古往今来多少事，都交付在笑谈之中。`,
     publishAt: "2026-12-16T20:00:00+08:00",
   },
+
+  {
+    id: "douglass-fourth-of-july",
+    cat: "speeches",
+    title: "七月四日对奴隶意味着什么（节选）",
+    subtitle: "What to the Slave Is the Fourth of July?",
+    author: "弗雷德里克·道格拉斯",
+    authorShort: "道格拉斯",
+    authorInitial: "D",
+    authorRole: "美国废奴运动领袖 · 演说家 · 1818 — 1895",
+    era: "1852年7月5日 · 纽约州罗切斯特·科林斯厅",
+    excerpt: "一个逃出奴隶制的人，在国庆日讲述这国家的另一面",
+    authorIntro: [
+      "美国废奴运动最具影响力的黑人演说家、作家与报刊主编。原名弗雷德里克·奥古斯都·华盛顿·贝利，生于马里兰州塔尔博特县一个种植园，生而为奴，少年时在巴尔的摩由女主人启蒙识字，此后自学读写。1838 年从马里兰逃出，改名道格拉斯，与妻子安娜·默里定居马萨诸塞州新贝德福德。",
+      "1841 年在楠塔基特的反奴隶制大会上讲述亲身经历，次年起受雇为马萨诸塞反奴隶制协会的专职讲师；1845 年出版第一部自传《弗雷德里克·道格拉斯：一个美国奴隶的生平自述》，1847 年在罗切斯特创办《北极星》报，主持笔政十余年。晚年历任哥伦比亚特区联邦法警（1877—1881）、特区契约登记官（1881—1886）、驻海地公使（1889—1891）。1895 年 2 月 20 日病逝于华盛顿的雪松山宅邸。",
+    ],
+    facts: [
+      ["生于", "1818年2月 · 马里兰州塔尔博特县（生而为奴）"],
+      ["报刊", "《北极星》创办人（1847，罗切斯特）"],
+      ["辞世", "1895年2月20日 · 华盛顿哥伦比亚特区"],
+    ],
+    background: [
+      { h: "七月五日，不是四日", p: "1852 年的 7 月 4 日恰是星期日，罗切斯特的纪念活动定在次日星期一上午十时举行。道格拉斯本人也坚持不在四日讲话。他在开场便提醒听众：报纸和招贴上写的仍是「七月四日的演说」。" },
+      { h: "妇女协会的邀请", p: "邀请出自罗切斯特妇女反奴隶制缝纫会。当年恰是纽约州完成废奴二十五周年，科林斯厅挤满近六百名听众，以白人为主。" },
+      { h: "讲完就付印", p: "演说全文随即刊于他自己在罗切斯特主持的《弗雷德里克·道格拉斯报》1852 年 7 月 9 日，同年又由罗切斯特 Lee, Mann 公司印成单行本，扉页标「应请付印」，卷首附缝纫会会长苏珊·波特的致谢函。今天通行的篇名并非出自作者之手。" },
+    ],
+    caveat: [
+      "原刊本 1852 年由罗切斯特 Lee, Mann 公司印行，扉页题 Oration, Delivered in Corinthian Hall, Rochester, by Frederick Douglass, July 5th, 1852；「七月四日对奴隶意味着什么」是后世通行的称法，非作者自题。",
+      "本篇原长约一万零四百词，中译只取开篇、转折、控诉与结语共九段，节略处以「……」标示；译文为本站自译。",
+      "「这个七月四日是属于你们的」一句，原刊本作 This Fourth July is yours，后世编本（如福纳编《道格拉斯演说与文选》）多补作 This Fourth of July，本站从原刊本。",
+      "生年不可确考：其主人账册记「Frederick Augustus son of Harriott Feby 1818」，学界多取 1818 年 2 月，确切日期不详；他后来以 2 月 14 日为自己的生日。",
+    ],
+    lang: "en",
+    type: "prose",
+    originalLabel: "英文原文（节选）",
+    translationLabel: "中文译文",
+    original: `Mr. President, Friends and Fellow Citizens
+
+He who could address this audience without a quailing sensation, has stronger nerves than I have. I do not remember ever to have appeared as a speaker before any assembly more shrinkingly, nor with greater distrust of my ability, than I do this day. A feeling has crept over me, quite unfavorable to the exercise of my limited powers of speech. The task before me is one which requires much previous thought and study for its proper performance. I know that apologies of this sort are generally considered flat and unmeaning. I trust, however, that mine will not be so considered. Should I seem at ease, my appearance would much misrepresent me. The little experience I have had in addressing public meetings, in country school houses, avails me nothing on the present occasion.
+
+The fact is, ladies and gentlemen, the distance between this platform and the slave plantation, from which I escaped, is considerable—and the difficulties to be overcome in getting from the latter to the former, are by no means slight. That I am here to-day is, to me, a matter of astonishment as well as of gratitude. You will not, therefore, be surprised, if in what I have to say, I evince no elaborate preparation, nor grace my speech with any high sounding exordium. With little experience and with less learning, I have been able to throw my thoughts hastily and imperfectly together; and trusting to your patient and generous indulgence, I will proceed to lay them before you.
+
+……
+
+Fellow-citizens, pardon me, allow me to ask, why am I called upon to speak here to-day? What have I, or those I represent, to do with your national independence? Are the great principles of political freedom and of natural justice, embodied in that Declaration of Independence, extended to us? and am I, therefore, called upon to bring our humble offering to the national altar, and to confess the benefits and express devout gratitude for the blessings resulting from your independence to us?
+
+……
+
+But, such is not the state of the case. I say it with a sad sense of the disparity between us. I am not included within the pale of this glorious anniversary! Your high independence only reveals the immeasurable distance between us. The blessings in which you, this day, rejoice, are not enjoyed in common.—The rich inheritance of justice, liberty, prosperity and independence, bequeathed by your fathers, is shared by you, not by me. The sunlight that brought life and healing to you, has brought stripes and death to me. This Fourth July is yours, not mine. You may rejoice, I must mourn.
+
+……
+
+Fellow-citizens; above your national, tumultuous joy, I hear the mournful wail of millions! whose chains, heavy and grievous yesterday, are, to-day, rendered more intolerable by the jubilee shouts that reach them. If I do forget, if I do not faithfully remember those bleeding children of sorrow this day, "may my right hand forget her cunning, and may my tongue cleave to the roof of my mouth!" To forget them, to pass lightly over their wrongs, and to chime in with the popular theme, would be treason most scandalous and shocking, and would make me a reproach before God and the world. My subject, then, fellow-citizens, is American Slavery. I shall see, this day, and its popular characteristics, from the slave's point of view. Standing, there, identified with the American bondman, making his wrongs mine, I do not hesitate to declare, with all my soul, that the character and conduct of this nation never looked blacker to me than on this 4th of July!
+
+……
+
+At a time like this, scorching irony, not convincing argument, is needed. O! had I the ability, and could I reach the nation's ear, I would, to day, pour out a fiery stream of biting ridicule, blasting reproach, withering sarcasm, and stern rebuke. For it is not light that is needed, but fire; it is not the gentle shower, but thunder. We need the storm, the whirlwind, and the earthquake.
+
+What, to the American slave, is your 4th of July? I answer: a day that reveals to him, more than all other days in the year, the gross injustice and cruelty to which he is the constant victim. To him, your celebration is a sham; your boasted liberty, an unholy license; your national greatness, swelling vanity; your sounds of rejoicing are empty and heartless; your denunciations of tyrants, brass fronted impudence; your shouts of liberty and equality, hollow mockery; your prayers and hymns, your sermons and thanksgivings, with all your religious parade, and solemnity, are, to him, mere bombast, fraud, deception, impiety, and hypocrisy—a thin veil to cover up crimes which would disgrace a nation of savages. There is not a nation on the earth guilty of practices, more shocking and bloody, than are the people of these United States, at this very hour.
+
+……
+
+Allow me to say, in conclusion, notwithstanding the dark picture I have this day presented of the state of the nation, I do not despair of this country. There are forces in operation, which must inevitably work The downfall of slavery. "The arm of the Lord is not shortened," and the doom of slavery is certain. I, therefore, leave off where I began, with hope.`,
+    translation: `主席先生，各位朋友，各位同胞：
+
+面对这满堂听众而能不生一丝怯意的人，神经定比我强。我不记得曾在哪个会场上讲话，比今天更为畏缩，更不信任自己的才力。一种极不利于我这有限辞令的感觉，已经漫上心头。眼前这个题目，须经许多思索与研究方能胜任。我知道，这类谦辞照例被视为空话；但我仍希望我这几句不至于如此。倘若我看上去从容自如，那这副样子就大大地骗了诸位。我过去在乡间校舍里对着公众集会说过的几句话，到此刻一点也帮不上忙。
+
+实情是，女士们、先生们：从这座讲台，到我逃出来的那座奴隶种植园，中间的距离相当可观——要从后者走到前者，须克服的困难也绝不轻微。我今天能站在这里，于我既是惊奇，也是感激。因此，倘若我在下面的话里显出并无精心准备，也不曾用冠冕堂皇的开场白来装点，诸位不必诧异。我以少许经验、更少的学问，把想法仓促而粗疏地凑在一处；仰赖诸位耐心而宽厚的包容，我这就把它们摆到诸位面前。
+
+……
+
+同胞们，恕我冒昧问一句：今天为什么叫我来这里讲话？我，或者我所代表的人们，与你们的民族独立有什么相干？那部《独立宣言》所载的政治自由与自然正义的伟大原则，可曾延及我们？难道因此就该由我向这民族的祭坛献上我们菲薄的祭品，为你们独立所赐的福分称颂恩德、表达虔诚的感激？
+
+……
+
+可是，实情并不是这样。我说这话，带着一种悲哀的自觉：你我之间何等悬殊。我并未被纳入这光辉的周年庆典的界限之内！你们那崇高的独立，恰恰照出了我们之间不可丈量的距离。你们今日所欢庆的福分，并非共同享有——你们父辈遗下的那份正义、自由、繁荣与独立的丰厚继承，由你们分享，而不由我分享。那曾给你们带来生命与疗治的阳光，给我带来的却是鞭痕与死亡。这个七月四日是属于你们的，不是我的。你们可以欢庆，我必须哀悼。
+
+……
+
+同胞们；在你们举国喧腾的欢乐之上，我听见千百万人的哀号！他们的锁链昨天还沉重而痛楚，今天被庆祝的呼喊传到耳中，越发难以忍受。倘若我忘了他们，倘若我今天不忠实地记着这些流血的、忧伤的儿女，「愿我的右手忘了技巧，愿我的舌头贴住上膛！」忘记他们，轻轻放过他们的冤屈，随着众人齐唱那流行的调子，那便是最可耻、最骇人的背叛，也要使我在上帝与世人面前蒙羞。那么，同胞们，我的题目就是美国奴隶制。今天，以及今天种种热闹的表象，我都要从奴隶的立场来看。我站在这里，与那美国奴隶同为一体，把他的冤屈当作我自己的冤屈，因此我要倾尽心力地宣告：这个国家的品格与作为，在我眼里从未像在这个七月四日这样黑暗！
+
+……
+
+在这样的时刻，需要的是灼人的反讽，而不是令人信服的论证。啊！倘若我有这份才力，倘若我能让这民族听见，我今天就要倾泻出一股灼热的洪流：锋利的讥嘲、摧折人的斥责、令人枯萎的讽刺与严厉的申饬。因为所需要的不是光，而是火；不是细雨，而是雷霆。我们需要风暴、旋风与地震。
+
+对美国的奴隶来说，你们的七月四日是什么？我回答：是一年之中最能向他揭示他所恒常承受的那份深重不义与残暴的日子。对他而言，你们的庆典是一场假面戏；你们夸耀的自由，是一种不虔的放纵；你们的国家伟大，是自我膨胀的虚荣；你们的欢声，空洞而全无心肝；你们对暴君的斥责，是厚颜无耻的放肆；你们对自由与平等的呼喊，是空洞的嘲弄；你们的祈祷与圣诗，你们的布道与感恩，连同一切宗教的排场与庄严，对他都只是浮夸、欺诈、蒙骗、不虔与伪善——一层薄薄的面纱，遮着那些足以使一个野蛮民族蒙羞的罪行。此时此刻，这地球上没有哪一个民族，所行之事比合众国的人民更令人震骇、更为血腥。
+
+……
+
+请允许我在结尾说一句：尽管我今天为这个国家的状况描出了一幅黯淡的图画，我并不对它绝望。有些力量正在运作，必将促成奴隶制的倾覆。「耶和华的膀臂并非缩短」，奴隶制的末日是确定的。因此，我从哪里开始，就从哪里收束——怀着希望。`,
+    publishAt: "2026-12-18T20:00:00+08:00",
+  },
 ];
