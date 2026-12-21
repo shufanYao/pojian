@@ -2907,4 +2907,96 @@ Allow me to say, in conclusion, notwithstanding the dark picture I have this day
 风刮过一更，雪下过一更，嘈杂的风雪声搅碎了思乡的心，连梦也做不成；我的故园，没有这样的声响。`,
     publishAt: "2026-12-23T20:00:00+08:00",
   },
+
+  {
+    id: "detruire-la-misere",
+    cat: "speeches",
+    title: "消灭贫困（节选）",
+    subtitle: "Détruire la misère",
+    author: "维克多·雨果",
+    authorShort: "雨果",
+    authorInitial: "H",
+    authorRole: "法国作家、诗人、剧作家 · 1802 — 1885",
+    era: "1849年7月9日 · 巴黎波旁宫",
+    excerpt: "只要人民还在受苦，你们就什么也没有做！",
+    authorIntro: [
+      "维克多·雨果（1802 — 1885），法国诗人、小说家、剧作家，十九世纪法国浪漫主义文学的代表人物。1802 年 2 月 26 日生于贝桑松，1841 年 1 月 7 日当选法兰西学院院士。代表作有长篇小说《巴黎圣母院》（1831）、《悲惨世界》（1862）、《九三年》（1874），以及《惩罚集》（1853）、《沉思集》（1856）等诗集。",
+      "1845 年获封法兰西贵族院议员（pair de France），1848 年当选制宪议会议员，1849 年当选立法议会议员。他在制宪议会中与右翼一起投票，在立法议会中却与极左翼一起投票，激烈反对路易-拿破仑·波拿巴；1851 年 12 月 2 日政变后，他组织抵抗，被迫流亡泽西岛与格恩西岛近二十年。1870 年帝国倾覆后回到巴黎，1876 年当选参议员；1885 年 5 月 22 日卒于巴黎，法国为他举行国葬，安葬于先贤祠。",
+    ],
+    facts: [
+      ["生于", "1802年2月26日 · 法国贝桑松"],
+      ["演说", "1849年7月9日 · 立法议会"],
+      ["辞世", "1885年5月22日 · 巴黎"],
+    ],
+    background: [
+      { h: "七月九日的波旁宫", p: "1849 年 7 月 9 日，立法议会辩论议员阿尔芒·德·梅兰（Armand de Melun）的一项提案：设立一个委员会，负责「筹备有关公共保障与公共救助的法律」。雨果发言支持这项提案，开篇就把不可消除的「苦难」与可以消灭的「贫困」分开。" },
+      { h: "从右翼到左翼", p: "雨果 1848 年当选制宪议会议员，1849 年又当选立法议会议员。法兰西学院所撰小传写道：他在前一届议会中与右翼一起投票，在后一届中则与极左翼一起投票。1851 年 12 月 2 日路易-拿破仑·波拿巴发动政变，他组织抵抗，随后被迫流亡。" },
+      { h: "演说与《悲惨世界》", p: "雨果对社会苦难的关切早于这篇演说：雨果故居纪念馆年表在 1834 年条下记《克洛德·格》的出版，称它印证了雨果对贫困问题的关注；1845 年，他开始写后来成为《悲惨世界》的初稿《Les Misères》。演说发表十三年后，1862 年，《悲惨世界》出版。" },
+    ],
+    caveat: [
+      "底本为《雨果全集》（巴黎：Ollendorf，1937，属 Imprimerie nationale 版《雨果全集》）《言行录》卷一《流亡之前》第 172—175 页所收演说文本，据法国维基文库据该版校对的转录页移录；法国国民议会官网「Grands discours parlementaires」专栏《Victor Hugo : « Détruire la misère »（9 juillet 1849）》所载为删节本，可资参校。",
+      "国民议会官网节录与全集本有异：官网本从同一句「Je ne suis pas…」起，略去全集本「La misère est une maladie du corps social…」等句及全部现场反应夹注，又作「pour vêtement」（单数），全集本作「pour vêtements」。本站正文从全集本，不取官网删节本。",
+      "全集本在「Je ne suis pas, Messieurs…」之前尚有论社会主义的一大段（如「il y a au fond du socialisme une partie des réalités douloureuses de notre temps…」），本站未收，故题标「节选」；所收部分的口头讲词完整未删，仅略去记录本括注的现场反应（如「Mouvements divers」「Très bien ! très bien !」「Bravos à gauche」）。",
+      "题名不一：国民议会官网与全集本此篇并题《Détruire la misère》（另有副题 Discours à l’Assemblée nationale législative），通行本或称《Discours sur la misère》；中译《消灭贫困》从前者。译文以「苦难」译 souffrance、以「贫困」译 misère，存首段二者对举。演说中巴黎贫户、六日未食而死的文人、蒙福孔尸骨场的母子三事，均系雨果当日的陈述，本站照录演说，未另作史实坐实。",
+    ],
+    lang: "fr",
+    type: "prose",
+    originalLabel: "法文原文（节选）",
+    translationLabel: "中文译文",
+    original: `Je ne suis pas, Messieurs, de ceux qui croient qu’on peut supprimer la souffrance en ce monde ; la souffrance est une loi divine ; mais je suis de ceux qui pensent et qui affirment qu’on peut détruire la misère.
+
+Remarquez-le bien, Messieurs, je ne dis pas diminuer, amoindrir, limiter, circonscrire, je dis détruire. La misère est une maladie du corps social comme la lèpre était une maladie du corps humain ; la misère peut disparaître comme la lèpre a disparu. Détruire la misère ! Oui, cela est possible. Les législateurs et les gouvernants doivent y songer sans cesse ; car, en pareille matière, tant que le possible n’est pas fait, le devoir n’est pas rempli.
+
+La misère, Messieurs, j’aborde ici le vif de la question, voulez-vous savoir où elle en est, la misère ? Voulez-vous savoir jusqu’où elle peut aller, jusqu’où elle va, je ne dis pas en Irlande, je ne dis pas au moyen-âge, je dis en France, je dis à Paris, et au temps où nous vivons ? Voulez-vous des faits ?
+
+Il y a dans Paris…
+
+Mon Dieu, je n’hésite pas à les citer, ces faits. Ils sont tristes, mais nécessaires à révéler ; et tenez, s’il faut dire toute ma pensée, je voudrais qu’il sortît de cette Assemblée, et au besoin j’en ferai la proposition formelle, une grande et solennelle enquête sur la situation vraie des classes laborieuses et souffrantes en France. Je voudrais que tous les faits éclatassent au grand jour. Comment veut-on guérir le mal si l’on ne sonde pas les plaies ?
+
+Voici donc ces faits.
+
+Il y a dans Paris, dans ces faubourgs de Paris que le vent de l’émeute soulevait naguère si aisément, il y a des rues, des maisons, des cloaques, où des familles, des familles entières, vivent pêle-mêle, hommes, femmes, jeunes filles, enfants, n’ayant pour lits, n’ayant pour couvertures, j’ai presque dit pour vêtements, que des monceaux infects de chiffons en fermentation, ramassés dans la fange du coin des bornes, espèce de fumier des villes, où des créatures s’enfouissent toutes vivantes pour échapper au froid de l’hiver.
+
+Voilà un fait. En voulez-vous d’autres ? Ces jours-ci, un homme, mon Dieu, un malheureux homme de lettres, car la misère n’épargne pas plus les professions libérales que les professions manuelles, un malheureux homme est mort de faim, mort de faim à la lettre, et l’on a constaté, après sa mort, qu’il n’avait pas mangé depuis six jours. Voulez-vous quelque chose de plus douloureux encore ? Le mois passé, pendant la recrudescence du choléra, on a trouvé une mère et ses quatre enfants qui cherchaient leur nourriture dans les débris immondes et pestilentiels des charniers de Montfaucon !
+
+Eh bien, messieurs, je dis que ce sont là des choses qui ne doivent pas être ; je dis que la société doit dépenser toute sa force, toute sa sollicitude, toute son intelligence, toute sa volonté, pour que de telles choses ne soient pas ! Je dis que de tels faits, dans un pays civilisé, engagent la conscience de la société tout entière ; que je m’en sens, moi qui parle, complice et solidaire, et que de tels faits ne sont pas seulement des torts envers l’homme, que ce sont des crimes envers Dieu !
+
+Voilà pourquoi je suis pénétré, voilà pourquoi je voudrais pénétrer tous ceux qui m’écoutent de la haute importance de la proposition qui vous est soumise. Ce n’est qu’un premier pas, mais il est décisif. Je voudrais que cette Assemblée, majorité et minorité, n’importe, je ne connais pas, moi de majorité et de minorité en de telles questions ; je voudrais que cette Assemblée n’eût qu’une seule âme pour marcher à ce grand but, à ce but magnifique, à ce but sublime, l’abolition de la misère !
+
+Et, messieurs, je ne m’adresse pas seulement à votre générosité, je m’adresse à ce qu’il y a de plus sérieux dans le sentiment politique d’une assemblée de législateurs. Et, à ce sujet, un dernier mot : je terminerai par là.
+
+Messieurs, comme je vous le disais tout à l’heure, vous venez, avec le concours de la garde nationale, de l’armée et de toutes les forces vives du pays, vous venez de raffermir l’État ébranlé encore une fois. Vous n’avez reculé devant aucun péril, vous n’avez hésité devant aucun devoir. Vous avez sauvé la société régulière, le gouvernement légal, les institutions, la paix publique, la civilisation même. Vous avez fait une chose considérable… Eh bien ! Vous n’avez rien fait !
+
+Vous n’avez rien fait, j’insiste sur ce point, tant que l’ordre matériel raffermi n’a point pour base l’ordre moral consolidé ! Vous n’avez rien fait tant que le peuple souffre ! Vous n’avez rien fait tant qu’il y a au-dessous de vous une partie du peuple qui désespère ! Vous n’avez rien fait, tant que ceux qui sont dans la force de l’âge et qui travaillent peuvent être sans pain ! tant que ceux qui sont vieux et qui ne peuvent plus travailler sont sans asile ! tant que l’usure dévore nos campagnes, tant qu’on meurt de faim dans nos villes, tant qu’il n’y a pas des lois fraternelles, des lois évangéliques qui viennent de toutes parts en aide aux pauvres familles honnêtes, aux bons paysans, aux bons ouvriers, aux gens de cœur ! Vous n’avez rien fait, tant que l’esprit de révolution a pour auxiliaire la souffrance publique ! Vous n’avez rien fait, rien fait, tant que, dans cette œuvre de destruction et de ténèbres, qui se continue souterrainement, l’homme méchant a pour collaborateur fatal l’homme malheureux !
+
+Vous le voyez, messieurs, je le répète en terminant, ce n’est pas seulement à votre générosité que je m’adresse, c’est à votre sagesse, et je vous conjure d’y réfléchir. Messieurs, songez-y, c’est l’anarchie qui ouvre les abîmes, mais c’est la misère qui les creuse. Vous avez fait des lois contre l’anarchie, faites maintenant des lois contre la misère !`,
+    translation: `诸位，我并不属于那种认为可以消除世间苦难的人；苦难是神圣的法则。但我属于那样一种人：他们相信，并且断言，贫困可以被消灭。
+
+诸位，请听清楚：我没有说减轻、缩小、限制、圈定，我说的是消灭。贫困是社会机体的疾病，正如麻风曾是人体上的疾病；贫困能够消失，正如麻风已经消失。消灭贫困！是的，这是可能的。立法者与执政者应当念念不忘这一点；因为在这类事情上，只要可能做到的还没有做到，责任就没有尽到。
+
+诸位，贫困——我这里触及的是问题的要害。你们想知道贫困已经到什么地步了吗？你们想知道它可能走到哪里，如今又走到了哪里吗？我不说爱尔兰，不说中世纪，我说的是法国，是巴黎，是我们生活的这个时代。你们要事实吗？
+
+在巴黎……
+
+我的天，我并不迟疑把这些事实列举出来。它们令人痛心，但必须揭示；而且，说实话，如果要把我的想法和盘托出：我但愿本次议会发起一场大规模而庄严的调查，查明法国劳动阶级与受苦阶级的真实处境；如有必要，我会正式提出这项动议。我但愿所有事实都大白于天下。不探查伤口，又怎么能想治好病呢？
+
+那么，请看这些事实。
+
+在巴黎，在那些不久前还轻易被暴动的风吹动的巴黎近郊，有一些街道、房屋、污秽的巢穴，那里的家庭——整整一家人——男人、女人、少女、孩子，全都杂乱地挤在一起；他们拿来做床铺、做被褥——我几乎要说，做衣服——的，只是一堆堆发酵发臭的破烂，是从街角界石边的污泥里捡来的，算是城市的粪肥；在那儿，活生生的人把自己埋进去，只为躲开冬天的寒冷。
+
+这是一个事实。还想听别的吗？几天前，一个人——我的天，一个不幸的文人，因为贫困并不放过自由职业，正如不放过体力劳动的职业——一个不幸的人饿死了，是字面意义上的饿死；人们在他死后查明，他已经六天没有吃东西。你们还想听更令人痛心的事吗？上个月，霍乱再度猖獗的时候，有人发现一位母亲和她的四个孩子，正在蒙福孔尸骨场那污秽不堪、带着瘟疫的残骸里寻找食物！
+
+那么，诸位，我要说：这样的事本不该存在！我要说：社会应当倾尽它的全部力量、全部关怀、全部智慧、全部意志，使这样的事不再存在！我要说：在一个文明国家里，这样的事实牵涉整个社会的良知；我，此刻正在讲话的人，感到自己是同谋，与它休戚相关；这样的事实不只是对人的亏负，更是对上帝犯下的罪行！
+
+正因为如此，我深受触动；正因为如此，我愿让所有听我讲话的人深切体会到，摆在诸位面前的这项提案何其重要。它只是第一步，却是决定性的一步。我希望这个议会——多数派也好，少数派也好，都无关紧要；在这类问题上，我不承认什么多数派和少数派——我希望这个议会只有一颗灵魂，朝着那个伟大的目标、那个壮丽的目标、那个崇高的目标前进：废除贫困！
+
+还有，诸位，我不只是在向你们的慷慨呼吁，我是在向一个立法者议会的政治情感中最严肃的部分呼吁。就此，我还有最后一句话：我就以此作结。
+
+诸位，正如我刚才所说，你们在国民自卫军、军队以及全国一切有生力量的协助下，刚刚再一次稳住了受到动摇的国家。你们没有在任何危险面前退缩，没有在任何责任面前犹豫。你们保全了有序的社会、合法的政府、各项制度、公共安宁，乃至文明本身。你们做了一件了不起的事……可是，你们什么也没有做！
+
+你们什么也没有做，我坚持这一点：只要重新稳固的物质秩序还没有以巩固的道德秩序为基础，你们就什么也没有做！只要人民还在受苦，你们就什么也没有做！只要在你们下面还有一部分人民在绝望，你们就什么也没有做！只要正当壮年、辛勤劳动的人还可能没有面包，只要年老力衰、再也无法工作的人还没有安身之所，只要高利贷还在吞噬我们的乡村，只要我们的城市里还有人饿死，只要还没有兄弟般的法律、福音的法律从四面八方来扶助正直的贫苦家庭、善良的农民、善良的工人、有良心的人们，你们就什么也没有做！只要革命的精神还以公众的苦难为帮手，你们就什么也没有做！只要在那场仍在暗中继续的毁灭与黑暗的事业里，作恶的人还有一个命定的同谋——不幸的人，你们就什么也没有做，什么也没有做！
+
+诸位，你们看到了，我在结束时再说一遍：我不只是在向你们的慷慨呼吁，也是在向你们的智慧呼吁；我恳请你们对此加以深思。诸位，请想一想：是无政府状态打开了深渊，但把深渊挖得更深的是贫困。你们已经制定了反对无政府状态的法律，现在就请制定反对贫困的法律！`,
+    publishAt: "2026-12-25T20:00:00+08:00",
+  },
 ];
